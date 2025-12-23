@@ -1,0 +1,5 @@
+chathr/
+├── index.php        ← tampilan chatbot
+├── chat.php         ← proses kirim & respon via AJAX
+├── db.php           ← koneksi DB
+├── style.css        ← gaya WhatsApp-style

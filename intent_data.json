@@ -1,0 +1,53 @@
+[
+  {"text": "berapa sisa cuti saya", "intent": "cuti_sisa"},
+  {"text": "sisa cuti saya tinggal berapa", "intent": "cuti_sisa"},
+  {"text": "saya ingin mengajukan cuti", "intent": "cuti_ajukan"},
+  {"text": "bagaimana cara mengajukan cuti", "intent": "cuti_ajukan"},
+  {"text": "kenapa gaji saya dipotong", "intent": "gaji_potongan"},
+  {"text": "potongan gaji saya tidak jelas", "intent": "gaji_potongan"},
+  {"text": "kapan gaji cair", "intent": "gaji_jadwal"},
+  {"text": "jadwal gajian bulan ini", "intent": "gaji_jadwal"},
+  {"text": "saya telat masuk", "intent": "absen_telat"},
+  {"text": "kenapa absensi saya merah", "intent": "absen_telat"},
+  {"text": "bagaimana koreksi absensi", "intent": "absen_koreksi"},
+  {"text": "saya lupa absen, bisa koreksi?", "intent": "absen_koreksi"},
+  {"text": "status lamaran saya", "intent": "rekrutmen_status"},
+  {"text": "lamaran saya sudah sampai mana", "intent": "rekrutmen_status"},
+  {"text": "jadwal interview saya kapan", "intent": "rekrutmen_jadwal"},
+  {"text": "wawancara saya hari apa", "intent": "rekrutmen_jadwal"},
+  {"text": "saya mau tanya soal gaji", "intent": "gaji_umum"},
+  {"text": "ada lowongan kerja?", "intent": "rekrutmen_info"},
+  {"text": "silahkan hubungi", "intent": "lowongan" },
+  {"text": "apa saja syarat rekrutmen", "intent": "rekrutmen_info"},
+  {"text": "cuti saya tinggal berapa hari", "intent": "cuti_sisa"},
+  {"text": "berapa sisa cuti saya", "intent": "cuti_sisa" },
+  {"text": "sisa cuti", "intent": "cuti_sisa" },
+  {"text": "apakah saya masih punya cuti?", "intent": "cuti_sisa" },
+  {"text": "sisa jatah cuti saya berapa?", "intent": "cuti_sisa" },
+
+  {"text": "saya ingin ajukan cuti", "intent": "cuti_ajukan" },
+  {"text": "bagaimana cara mengajukan cuti?", "intent": "cuti_ajukan" },
+  {"text": "saya mau ambil cuti", "intent": "cuti_ajukan" },
+
+  {"text": "cara input cuti ke sistem", "intent": "cuti_ajukan"},
+  {"text": "gaji bulan ini sudah masuk belum", "intent": "gaji_jadwal"},
+  {"text": "saya mau tanya absen", "intent": "absen_umum"},
+  {"text": "absen bagaimana ya", "intent": "absen_umum"},
+  {"text": "info tentang absensi", "intent": "absen_umum"},
+  {"text": "saya mau tanya absen", "intent": "absen_umum" },
+  {"text": "absen bagaimana ya", "intent": "absen_umum" },
+  {"text": "info tentang absensi", "intent": "absen_umum" },
+  {"text": "halo", "intent": "halo" },
+  {"text": "hai", "intent": "halo" },
+  {"text": "assalamualaikum", "intent": "halo" },
+  {"text": "selamat pagi", "intent": "halo" },
+   {"text": "mau dibantu", "intent": "umum" }
+  
+
+
+
+
+
+
+  
+]
